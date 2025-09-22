@@ -1,0 +1,70 @@
+body {
+    display: grid;
+    grid-template-rows: 100px 1fr 100px;
+    place-items: center;
+}
+
+
+.header {
+    grid-row: 1 / 2;
+}
+
+.content {
+    grid-row: 2 / 3;
+}
+
+.footer {
+    grid-row: 3 / 4;
+}
+
+#btnnew {
+    font-weight: bold;
+    font-size: 24px;
+    color: white;
+    background-color: rgb(63, 185, 63);
+    padding: 12px 20px;
+    border-color: black;
+    border-radius: 8px;
+
+}
+
+form {
+    display: grid;
+    border-radius: 12px;
+    background-color: aliceblue;
+    border-color: rgb(37, 37, 179);
+    grid-template-rows: 2fr 2fr 2fr 2fr 1fr;
+    place-items: center;
+}
+
+input {
+    border-radius: 8px;
+}
+
+form button {
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    background-color: rgb(84, 117, 226);
+    border-color: black;
+    border-radius: 8px;
+
+}
+
+.erasebutton {
+    font-weight: bold;
+    color: white;
+    background-color: rgb(216, 16, 16);
+    border-color: black;
+    border-radius: 8px;
+
+}
+
+.statusbutton {
+    font-weight: bold;
+    color: white;
+    background-color: rgb(175, 152, 152);
+    border-color: black;
+    border-radius: 8px;
+
+}
