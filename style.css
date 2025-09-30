@@ -1,20 +1,18 @@
-body {
-    display: grid;
-    grid-template-rows: 100px 1fr 100px;
-    place-items: center;
+.main-grid {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
 }
 
-
-.header {
-    grid-row: 1 / 2;
+/* colonne formulaire */
+.left {
+  flex: 0 0 300px; /* largeur fixe ou ajustable */
 }
 
-.content {
-    grid-row: 2 / 3;
-}
-
-.footer {
-    grid-row: 3 / 4;
+/* colonne tableau */
+.right {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 #btnnew {
@@ -29,12 +27,10 @@ body {
 }
 
 form {
-    display: grid;
     border-radius: 12px;
     background-color: aliceblue;
-    border-color: rgb(37, 37, 179);
-    grid-template-rows: 2fr 2fr 2fr 2fr 1fr;
     place-items: center;
+    padding: 12px;
 }
 
 input {
@@ -67,4 +63,36 @@ form button {
     border-color: black;
     border-radius: 8px;
 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+
+    background-image: url("./library_img.avg");
+    background-size: cover;     /* couvre tout l'écran */
+    background-position: center; /* centré */
+    background-attachment: fixed; /* reste fixe quand tu scrolles */
+    background-repeat: no-repeat; /* pas de répétition */
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+    background-color: antiquewhite;
+}
+
+th, td {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+
+#form-container {
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    max-width: 400px;
 }

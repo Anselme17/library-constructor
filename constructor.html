@@ -7,26 +7,19 @@
   <link rel="stylesheet" href="style.css"> <!-- si tu veux du CSS -->
 </head>
 <body>
+  <h1>📚 My Library</h1>
 
-  <div class="header">
-    <h1>My Library</h1>
+  <div class="main-grid">
+    <div class="left">
+      <button id="btnnew">+ Add new book</button>
+      <div id="form-container"></div>
+    </div>
+    <div class="right">
+      <div id="library-table"></div>
+    </div>
   </div>
 
-  <div class="content">
-    <!-- Ici ton tableau sera injecté par JavaScript -->
-    <div id="library-table"></div>
-
-  </div>
-
-  <div class="footer">
-    <button id="btnnew">New Book !</button>
-  </div>
-
-  <!-- Form de submission de new book -->
-
-    <div id="form-container"></div>
-
-  <!-- Lien vers ton script -->
+  <!-- Ton script (soit inline, soit en fichier séparé) -->
   <script src="constructor.js"></script>
 </body>
 </html>
