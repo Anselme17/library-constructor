@@ -178,7 +178,7 @@ class FormView {
         </div>
         <div>
           <label for="pages">Number of pages : </label>
-          <input type="number" name="pages" id="pages" required />
+          <input type="number" name="pages" id="pages" max="5000" required />
         </div>
         <div>
           <label>
@@ -189,6 +189,18 @@ class FormView {
         <button type="submit">Add Book</button>
       </form>
     `;
+
+    const valpages = this.container.querySelector("#pages");
+
+    valpages.addEventListener("input", () => {
+      valpages.setCustomValidity("");
+
+      if (valpages.validity.rangeOverflow) {
+        valpages.setCustomValidity("Le nombre de pages ne peut pas dépasser 5000");
+      }
+    });
+
+
 
     const form = this.container.querySelector("#bookForm");
     form.addEventListener("submit", (e) => {
